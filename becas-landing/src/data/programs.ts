@@ -24,7 +24,7 @@ export const programs = [
       "Campus virtual moderno",
       "Coach personalizado",
     ],
-    cardImage: mbaCard,
+    cardImage:  '../public/images/homePage/MASTER_MBA.jpg',
     cardTitle: "Alta Dirección Empresarial (MBA)",
     cardDescription:
       "Formación integral para liderar organizaciones en entornos competitivos y globales.",
@@ -193,7 +193,7 @@ testimonials: [
       "Campus virtual moderno",
       "Coach personalizado",
     ],
-    cardImage: proyectosCard,
+    cardImage: '../public/images/homePage/MASTER_MDGP.jpg',
     cardTitle: "Dirección y Gestión de Proyectos",
     cardDescription:
       "Lidera proyectos con enfoque estratégico, técnico y humano.",
@@ -365,7 +365,7 @@ testimonials: [
       "Campus virtual moderno",
       "Coach personalizado",
     ],
-    cardImage: innovacionCard,
+    cardImage:  '../public/images/homePage/MASTER_INNNOVACION-DIGITAL.jpg',
     cardTitle: "Innovación Digital y Excelencia Empresarial",
     cardDescription:
       "Lidera la transformación digital y la innovación empresarial.",
@@ -537,7 +537,7 @@ testimonials: [
       "Campus virtual moderno",
       "Coach personalizado",
     ],
-    cardImage: capitalCard,
+    cardImage: '../public/images/homePage/MASTER_CAPITAL-HUMANO.jpg',
     cardTitle: "Capital Humano y Desarrollo de Empresas",
     cardDescription:
       "Gestiona el talento humano y lidera la transformación organizacional.",
